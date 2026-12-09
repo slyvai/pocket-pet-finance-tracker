@@ -7,7 +7,7 @@ Aplikasi pencatat keuangan pribadi dengan **virtual pet** yang ikut tumbuh seiri
 - 💸 Catat pemasukan dan pengeluaran dengan cepat
 - 🗂️ Kelompokkan transaksi berdasarkan kategori
 - 📊 Ringkasan keuangan `[harian/bulanan]`
-- 🐱 **Gamifikasi virtual pet**: petmu senang kalau kamu rajin mencatat dan menjaga pengeluaran, dan sedih kalau kamu lama tidak mencatat 
+- 🐱 **Gamifikasi virtual pet**: petmu senang kalau kamu rajin mencatat dan menjaga pengeluaran.
 
 ## 🛠️ Teknologi
 
