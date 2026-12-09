@@ -1,8 +1,6 @@
 # 🐾 Finance Tracker
 
-Aplikasi pencatat keuangan pribadi dengan **virtual pet** yang ikut tumbuh seiring kebiasaan finansialmu. Dibuat dengan Flutter sebagai Capstone Project.
-
-> Ngatur uang itu nggak harus membosankan. Catat transaksi, rawat petmu, dan bangun kebiasaan finansial yang lebih sehat.
+Aplikasi pencatat keuangan pribadi dengan **virtual pet** yang ikut tumbuh seiring kebiasaan finansialmu.
 
 ## ✨ Fitur
 
@@ -17,8 +15,7 @@ Aplikasi pencatat keuangan pribadi dengan **virtual pet** yang ikut tumbuh seiri
 |---|---|
 | Framework | Flutter |
 | Bahasa | Dart |
-| Penyimpanan data |
-| State management |
+| Penyimpanan data | SQLite |
 
 ## 📲 Cara Instal (Pengguna)
 
